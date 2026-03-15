@@ -1,0 +1,306 @@
+*{margin: 0; padding: 0; box-sizing: border-box;}
+
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Zetta:wght@100..900&display=swap');
+
+body{
+    font-family: 'Libre Baskerville', serif;
+}
+nav{
+    position: fixed; 
+    background-position: center;
+    margin-top: 10px; ;     
+    margin-left: 1600px; 
+    width: 15%;    
+    z-index: 1000;  
+    display: flex;
+    border-radius: 10px;
+
+
+    background-color: rgb(0, 0, 0); 
+    padding: 10px 0;
+    justify-content: center;
+    
+    
+}
+nav ul{
+    display: flex;
+    gap: 30px;
+
+}
+nav ul li{
+    list-style: none;
+
+}
+nav ul li a{
+    text-decoration: none;
+    color: white; 
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+}
+nav ul li a:hover{
+    color: #2a76e9;
+}
+#btn-inicio{
+    background-color: rgba(0, 0, 0, 0.582); 
+    letter-spacing: 1.0px;
+    justify-content: center;
+    padding: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+
+
+
+.inicio{
+    background:  linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url(ASSETS/convento-background.jpg) center/cover no-repeat;
+    height: 100vh;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    
+}
+.conteudo-inicio{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+.conteudo-inicio h1{
+   display:flex;
+   color: white;
+   margin-bottom: 300px;
+   margin-left: 40px;
+   font-size: 60px;
+   text-align: center;
+   
+}
+.btn-clique{
+    display:inline-block;
+    text-decoration: none;
+    color: white;
+    font-size: 40px;
+    margin-top: 0;
+    margin-right: 10px;
+
+    background-color:  rgb(44, 60, 22, 0.8) ;
+    border-radius: 30px;
+    
+    padding: 5px;
+}
+.btn-clique:hover{
+     background-color: rgba(44,60,22,0.8);
+    transform: scale(1.05);
+    transition: 0.3s;
+    color: rgb(96, 157, 226);
+
+}
+.apresentação{
+    display: flex;
+    flex-direction: column;
+    background-color: #1e2129;
+    height: 100vh;
+    margin-left: 0 ;
+    margin-right: 0;
+    align-items: center;}
+    
+.card:nth-child(1){
+    grid-column:1;
+    margin-left: 700px
+}
+
+.card:nth-child(2){
+    margin-right:  650px;;
+    grid-column:3;
+}
+    
+.apresentação h1{
+    text-align: center;
+    font-size: 90px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    color: white;
+}
+
+.imagens-cards{
+     display: grid;
+     grid-template-columns: repeat(3,1fr);
+     gap: 40px;
+     justify-items: center;
+     align-content: center;
+    }
+.card img{
+    margin: 10px;
+    max-width:300px;
+    height:200px;
+    object-fit:cover;
+    border-radius:50px;
+    object-fit:cover;
+
+}
+.card h3{
+    color:white;
+    margin-top:5px;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 5px;
+    font-family: 'Montserrat', sans-serif;
+    
+}
+.card a{
+    text-decoration: none;
+}
+
+.card:hover{
+    transition: 0.5s;
+    transform:scale(1.15);
+}
+.indivual{
+    background-color: whitesmoke;
+    height: 100vh;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+}
+
+.txt{
+    margin-right: 250px;
+    gap: 40px;
+}
+#titulo{    
+    font-size: 100px;
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 30px ;
+    font-family: the seasons;
+    white-space: nowrap;
+}
+#titulo::after{
+    content: "";
+    display: block;
+    width: 300px;
+    height: 4px;
+    background: rgba(65, 136, 230, 0.836);
+    margin: 10px auto;
+    animation: linha 3s forwards;
+    animation-timeline: view();
+    animation-range: entry 70% cover 90%;
+
+}
+@keyframes linha{
+    from{
+        width: 0;
+    }
+    to{
+        width: 300px;
+    }
+}
+
+.sub{
+    font-size: 30px;
+     display:flex;
+     flex-direction: column;
+    align-items:center;
+    gap: 10px   ;
+}
+
+
+.sub p {
+    max-width: 600px;
+    line-height: 1.6;
+    text-align: center;
+    
+}
+.lista{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 30px;
+}
+
+
+.indivual img{
+    max-width: 800px;
+    opacity: 0%;
+    height: 500px;
+    width: auto;
+    border-radius: 40px;
+    margin-top: 200px;
+    margin-left: 200px;
+    box-shadow: #1e2129 6px 6px 8px;
+    animation: imagem 2.5s forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 70%;
+    outline: 4px solid #2a76e9; 
+}                                                                                               
+@keyframes imagem{
+    from{
+        opacity: 0%;
+    }
+    to{
+        opacity:100% ;
+    }
+}
+.indivual img a{    
+     max-width: 800px;
+    opacity: 0%;
+    height: 500px;
+    width: auto;
+    border-radius: 40px;
+    margin-top: 200px;
+    margin-left: 200px;
+    box-shadow: #1e2129 6px 6px 8px;
+    animation: imagem 2.5s forwards;
+    animation-timeline: view();
+    animation-range: entry 0% cover 70%;
+}
+.indivual img:hover{
+    transform: scale(1.10);
+    transition: 0.6s;
+    outline: 4px solid #2a76e9; 
+    outline-offset: 5px;        
+    cursor: pointer;
+}
+
+.btn{
+    margin-top: 50px;
+    background-color: cadetblue;
+    border-radius: 30px;
+    padding: 5px;
+}
+.btn a{
+    font-size: 30px;
+    text-decoration: none;
+    color: white;
+}
+.btn:hover{
+    transition: 0.6s;
+    transform: scale(1.10);
+}
+#titulo-farol{    
+    font-size: 80px;
+    text-align: right;
+    margin-bottom: 50px;
+    margin-top: 30px ;
+    font-family: the seasons;
+    white-space: nowrap;
+}
+#titulo-farol::after{
+    content: "";
+    display: block;
+    width: 500px;
+    height: 4px;
+    background: rgba(65, 136, 230, 0.836);
+    margin: 10px auto;
+    animation: linha 3s forwards;
+    animation-timeline: view();
+    animation-range: entry 70% cover 97%;
+
+}
